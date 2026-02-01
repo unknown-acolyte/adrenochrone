@@ -1,0 +1,96 @@
+﻿## Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Aa]rchive/
+
+## .NET / NuGet
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.cache
+*.vs/
+*.vscode/
+.nuget/
+packages/
+*.nupkg
+*.snk
+*.DotSettings.user
+[Tt]est[Rr]esult*/
+TestResults/
+
+## Rider / ReSharper / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+__history/
+.resharper/
+_ReSharper*/
+_ReSharper.*
+ Rider/
+*.suo
+*.user
+*.sln.iml
+
+## Rider caches & logs
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/.name
+.idea/compiler.xml
+.idea/inspectionProfiles/
+.idea/misc.xml
+.idea/runConfigurations/
+.idea/codeStyles/
+.idea/sonarlint/
+.idea/jarRepositories.xml
+
+# Coverage & reports
+*.coverage
+*.coveragexml
+coverlet.coverage.*
+coverage.xml
+coverage.opencover.xml
+lcov.info
+TestResults/
+**/TestResults/
+
+# Logs & diagnostics
+*.log
+*.tmp
+*.cache
+*.DS_Store
+Thumbs.db
+
+# Rider Unity / game dev extras (if applicable)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Package files
+*.zip
+*.rar
+*.7z
+
+# Keep these usually (uncomment if you really want to ignore them)
+# *.csproj
+# *.sln
+# Directory.Build.props
+# Directory.Build.targets
+
+examples/
